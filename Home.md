@@ -2,12 +2,12 @@
 
 The task of this project is to create a robot using LEGO EV3 kits that will deposit coloured cubes in their corresponding dropoff zones along a path. This wiki will serve to document the software design and other important aspects.
 
-## Software System Overview
+# Software System Overview
 There will be 4 main software subsystems that will be designed and developed for the success of the robot. 
 
 1. The first subsystem is the maneuvering subsystem, this subsystem is responsible for following the track and staying between the red and blue lines. It is also responsible for stopping when it reaches a drop-off zone along the path.
 
-2. The second subsystem is the drop-off zone detection subsystem. Once the maneuvering subsystem has stopped at a point along the path with a drop-off zone, marked with a green stripe, this subsystem will search for the precise location of the dropoff zone reltive to the position of the robot at the time. 
+2. The second subsystem is the drop-off zone detection subsystem. Once the maneuvering subsystem has stopped at a point along the path with a drop-off zone, marked with a green stripe, this subsystem will search for the precise location of the drop-off zone relative to the position of the robot at the time. 
 
 3. The third subsystem is the loading subsystem. This subsystem is in charge of getting the cube corresponding to the drop-off zone from the robot and loaded onto the dispense mechanism.
 
