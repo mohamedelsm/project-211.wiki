@@ -17,3 +17,10 @@ These subsystems activate sequentially and in a loop as shown in the figure belo
 
 ![alt text](https://github.com/mohamedelsm/project-211/blob/main/images/Software_Subsystems.jpeg)
 
+## Maneuvering Subsystem
+
+This is a flowchart describing the behaviour of the maneuvering subsystem. The robot starts by moving forward while constantly detecting the colour beneath it. If it detects red then it should turn right, and if it detects blue it should turn left, otherwise it should go forward then to stay to track. If it detects green then it means it has reached a drop-off zone and should stop and call the detection subsystem to start the delivery process.
+
+![alt text](https://github.com/mohamedelsm/project-211/blob/main/images/Maneuvering.jpeg)
+
+
