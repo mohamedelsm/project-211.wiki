@@ -23,4 +23,14 @@ This is a flowchart describing the behaviour of the maneuvering subsystem. The r
 
 ![alt text](https://github.com/mohamedelsm/project-211/blob/main/images/Maneuvering.jpeg)
 
+### Implementation
+
+The subsystem was implemented using a series of if statement to evaluate which colour is being detected, then it would adjust the motors to do the required maneuvers. Throughout the multiple iterations of this code, the main variables that were at play were the ranges for the RGB values and the motor powers. 
+
+- RGB ranges: In our early attempts, the robot would not detect the colours consistently enough which led to it leaving the track frequently. We used our results for the LAB2 as well as our own tests do adjust the RGB thresholds for each colours. They needed to be large enough to be able to detect under different lighting condition, but they also had to be distinct so the colours can be properly distinguished. From our tests, the following are the ranges we found to be acceptable for each colour:
+
+- Motor powers: We made multiple run with different motor powers to determine how sharp the robots turn should be. There were instances where the robot did not turn quickly enough and ended up leaving the track, so we opted for sharper turns to solve this issue.
+![alt text](https://github.com/mohamedelsm/project-211/blob/main/images/maneuvering_code.png)
+
+
 
