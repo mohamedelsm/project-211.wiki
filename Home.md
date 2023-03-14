@@ -5,8 +5,15 @@ The task of this project is to create a robot using LEGO EV3 kits that will depo
 ## Software System Overview
 There will be 4 main software subsystems that will be designed and developed for the success of the robot. 
 
-1. The first subsystem is the maneuvering subsystem, this subsystem is responsible for following the track and staying between the red and blue lines. It is also responsible for stopping when it reaches a dropoff zone along the path.
+1. The first subsystem is the maneuvering subsystem, this subsystem is responsible for following the track and staying between the red and blue lines. It is also responsible for stopping when it reaches a drop-off zone along the path.
 
-2. The second subsystem is the    
+2. The second subsystem is the drop-off zone detection subsystem. Once the maneuvering subsystem has stopped at a point along the path with a drop-off zone, marked with a green stripe, this subsystem will search for the precise location of the dropoff zone reltive to the position of the robot at the time. 
+
+3. The third subsystem is the loading subsystem. This subsystem is in charge of getting the cube corresponding to the drop-off zone from the robot and loaded onto the dispense mechanism.
+
+4. The forth subsystem is the delivery subsystem. Once the correct cube is loaded, this system will be deliver the cube from the robot onto the drop-off zone.
+
+These subsystems activate sequentially and in a loop as shown in the figure below.
+
 ![alt text](https://github.com/mohamedelsm/project-211/blob/main/images/Software_Subsystems.jpeg)
 
