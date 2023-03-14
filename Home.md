@@ -29,8 +29,41 @@ The subsystem was implemented using a series of if statement to evaluate which c
 
 - RGB ranges: In our early attempts, the robot would not detect the colours consistently enough which led to it leaving the track frequently. We used our results for the LAB2 as well as our own tests do adjust the RGB thresholds for each colours. They needed to be large enough to be able to detect under different lighting condition, but they also had to be distinct so the colours can be properly distinguished. From our tests, the following are the ranges we found to be acceptable for each colour:
 
+| Colour      | R | G | B |
+| :---        |    :----:   |  :----: | :----: |
+| Red      | 160-190 | 10-28 | 10-16 |
+| Orange   | 175-205 | 28-45 | 10-25 |
+| Yellow   | 180-220 | 120-135 | 17-27 | 
+| Green   | 20-45 | 60-75 | 15-25 | 
+| Blue   | 15-30 | 15-30 | 25-40 | 
+| Purple   | 100-140 | 8-20 | 20-35 | 
+
 - Motor powers: We made multiple run with different motor powers to determine how sharp the robots turn should be. There were instances where the robot did not turn quickly enough and ended up leaving the track, so we opted for sharper turns to solve this issue.
-![alt text](https://github.com/mohamedelsm/project-211/blob/main/images/maneuvering_code.png)
 
-
-
+Here is the current implementation (2023-03-14):
+```python
+   while True:
+        rgb = COLOR_SENSOR.get_rgb()
+        print(rgb)
+        R=rgb[0]
+        G=rgb[1]
+        B=rgb[2]
+        
+        if R in range(110,190) and G in range(10,28) and B in range(10,16):
+            print("red")
+            MOTORL.set_power(-15)
+            MOTORR.set_power(70)
+        elif R in range(15,30) and G in range(15,30) and B in range(25,40):
+            print("blue")
+            MOTORL.set_power(70)
+            MOTORR.set_power(-15)
+        elif R in range(15,45) and G in range(40,75) and B in range(5,25):
+            print("green")
+            MOTORL.set_power(0)
+            MOTORR.set_power(0)
+        else:
+            MOTORL.set_power(20)
+            MOTORR.set_power(20)
+        
+        time.sleep(0.1)
+```
